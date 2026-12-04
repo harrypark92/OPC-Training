@@ -1,4 +1,4 @@
-# Pattern to Mask
+# OPC-Training · Pattern to Mask
 
 BLN → TDLO → OPC → ORC → MRC → MDP를 설명하는 한국어 인터랙티브 교육 페이지입니다.
 
